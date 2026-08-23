@@ -1,16 +1,18 @@
-## Hi there 👋
+<h1 align="center">Hey there, I'm Tonuxy</h1>
 
-<!--
-**Tonuxy/Tonuxy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Developer and Gamer</b>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I love building things from scratch and figuring out how
+stuff works under the hood.
+
+## Projects
+
+- ☁️ Cloudi
+- 🟢 Lime Studio
+- ⚡ MeteorPanel
