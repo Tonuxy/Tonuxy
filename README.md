@@ -12,11 +12,9 @@
 
 ## About Me
 
-I love building things from scratch and figuring out how
-stuff works under the hood.
+Hey, I’m Tonuxy. I love making apps, platforms, editors, utilities or anything that blends creativity and tech. Cloudi and OrbitAI are my main playgrounds.
 
 ## Projects
 
 - ☁️ Cloudi
-- 🟢 Lime Studio
-- ⚡ MeteorPanel
+- 🌌 OrbitAI
