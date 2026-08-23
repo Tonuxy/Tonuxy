@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" width="500">
+  <img src="./milky-way-galaxy-line-icon-illustration-vector.jpg" width="500">
 </p>
 
 <h1 align="center">Hey there, I'm Tonuxy</h1>
