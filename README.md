@@ -12,7 +12,7 @@
 
 ## About Me
 
-Hey, I’m Tonuxy. I love making apps, platforms, editors, utilities or anything that blends creativity and tech. Cloudi and OrbitAI are my main playgrounds.
+Hey, I’m Tonuxy. I love making apps, platforms, editors, utilities or anything that blends creativity and tech. Cloudi, Lantern, MeteorPanel and Pyra are my main playgrounds.
 
 ## Projects
 
