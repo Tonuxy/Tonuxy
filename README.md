@@ -18,3 +18,5 @@ Hey, I’m Tonuxy. I love making apps, platforms, editors, utilities or anything
 
 - ☁️ Cloudi
 - 🌌 OrbitAI
+- 🏮 Lantern
+- ♨️ Pyra
